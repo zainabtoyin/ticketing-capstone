@@ -1,6 +1,6 @@
 import { performance } from 'node:perf_hooks';
 
-const BOOKINGS = 200_000; // try doubling this
+const BOOKINGS = 100_000; // try doubling this
 const LOOKUPS = 500;
 
 const list = [];
